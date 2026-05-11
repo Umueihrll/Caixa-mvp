@@ -9,7 +9,7 @@ Funcionalidades:
 
 # Cash Manager
 
-Sistema de gerenciamento de caixa para bares e restaurantes.
+Sistema de gerenciamento de caixa
 
 ## MVP
 - Abertura e fechamento de caixa
